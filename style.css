@@ -1,0 +1,24 @@
+h1 {
+  color: rgb(0, 255, 255);
+  background-color: rgb(245, 37, 72);
+}
+
+h2 {
+  color: rgb(0, 255, 255);
+}
+
+li {
+  font-size: 40px;
+  text-decoration: underline;
+  font-weight: bold;
+  color: green;
+}
+
+p {
+  font-size: 40px;
+  text-decoration: underline;
+  font-weight: bold;
+  color: green;
+}
+
+/*# sourceMappingURL=style.css.map */

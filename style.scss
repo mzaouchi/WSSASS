@@ -1,0 +1,29 @@
+@use 'variables';
+
+$manaarah : rgb(0, 255, 255);
+
+@mixin sehla{
+    font-size: 40px;
+    text-decoration: underline;
+    font-weight: bold;
+    color: green;
+}
+
+h1{
+    color: $manaarah;
+    background-color: variables.$ahmed;
+}
+
+h2{
+    color: $manaarah;
+}
+
+
+li{
+    @include sehla()
+}
+
+p{
+  @include sehla()
+}
+
